@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Coffee quality check illustration</title>
+  <desc id="desc">A shield, check mark, coffee beans, and inspection grid in red, black, and white.</desc>
+  <rect width="1200" height="800" rx="52" fill="#171313"/>
+  <g opacity=".16" stroke="#fff" stroke-width="2">
+    <path d="M0 100h1200M0 200h1200M0 300h1200M0 400h1200M0 500h1200M0 600h1200M0 700h1200"/>
+    <path d="M100 0v800M200 0v800M300 0v800M400 0v800M500 0v800M600 0v800M700 0v800M800 0v800M900 0v800M1000 0v800M1100 0v800"/>
+  </g>
+  <circle cx="600" cy="410" r="260" fill="#b00000" opacity=".18"/>
+  <path d="M600 128l250 92v178c0 178-104 292-250 350-146-58-250-172-250-350V220z" fill="#fff"/>
+  <path d="M600 179l198 72v147c0 132-72 228-198 283-126-55-198-151-198-283V251z" fill="#b00000"/>
+  <path d="M492 407l73 72 154-178" fill="none" stroke="#fff" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#fff">
+    <ellipse cx="220" cy="585" rx="80" ry="42" transform="rotate(-24 220 585)"/>
+    <path d="M174 620c40-51 68-76 98-87" fill="none" stroke="#b00000" stroke-width="8"/>
+    <ellipse cx="977" cy="204" rx="80" ry="42" transform="rotate(22 977 204)"/>
+    <path d="M928 176c44 14 74 39 103 79" fill="none" stroke="#b00000" stroke-width="8"/>
+  </g>
+  <text x="70" y="95" fill="#fff" font-family="Arial Black, Impact, sans-serif" font-size="44" letter-spacing="3">QUALITY, CHECKED.</text>
+  <text x="70" y="145" fill="#d8cece" font-family="Arial, sans-serif" font-size="25">Third-party quality language requires documentation before publishing.</text>
+</svg>

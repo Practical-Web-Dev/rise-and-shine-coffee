@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Guatemalan highland coffee origin illustration</title>
+  <desc id="desc">A red sun rising behind layered mountain peaks and a coffee branch.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff7f5"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="mountain" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d31b1b"/>
+      <stop offset="1" stop-color="#7d0000"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="52" fill="url(#sky)"/>
+  <circle cx="600" cy="246" r="132" fill="#d31b1b" opacity=".13"/>
+  <circle cx="600" cy="246" r="90" fill="#b00000"/>
+  <g stroke="#b00000" stroke-width="14" stroke-linecap="round">
+    <path d="M600 74v-44"/><path d="M490 100l-25-40"/><path d="M710 100l25-40"/>
+    <path d="M424 176l-43-19"/><path d="M776 176l43-19"/>
+  </g>
+  <path d="M50 560L320 298l150 142 145-186 180 205 118-118 237 219v150H50z" fill="url(#mountain)"/>
+  <path d="M50 620L320 420l145 124 150-168 190 188 110-102 235 158v90H50z" fill="#4b0909" opacity=".88"/>
+  <path d="M0 710h1200v90H0z" fill="#171313"/>
+  <g transform="translate(800 525) rotate(-12)">
+    <path d="M0 160C100 80 170 10 235-105" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+    <g fill="#fff">
+      <ellipse cx="57" cy="108" rx="48" ry="22" transform="rotate(-28 57 108)"/>
+      <ellipse cx="116" cy="52" rx="48" ry="22" transform="rotate(23 116 52)"/>
+      <ellipse cx="168" cy="-12" rx="48" ry="22" transform="rotate(-25 168 -12)"/>
+      <circle cx="97" cy="91" r="20"/><circle cx="143" cy="30" r="20"/><circle cx="195" cy="-37" r="20"/>
+    </g>
+  </g>
+  <text x="72" y="106" fill="#171313" font-family="Arial Black, Impact, sans-serif" font-size="45" letter-spacing="3">REMOTE HIGHLANDS</text>
+  <text x="72" y="158" fill="#7a7070" font-family="Arial, sans-serif" font-size="25">Original branded illustration — replace with verified farm photography when available.</text>
+</svg>
